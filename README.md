@@ -384,35 +384,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
----
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 📚 Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@article{vocational_matching_2026,
-  title={Dual-Tower Deep Network with RAG Enhancement for China-Africa
-         Vocational Education Supply-Demand Matching},
-  author={Your Name},
-  journal={Journal Name},
-  year={2026}
-}
-```
-
----
-
-## 📧 Contact
-
-- **Author**: Your Name
-- **Email**: your.email@example.com
-- **Project Link**: [https://github.com/your-username/vocational-education-matching](https://github.com/your-username/vocational-education-matching)
 
 ---
 
